@@ -8,6 +8,8 @@ So to make it easy i ended up using a simple plane object, calculate all needed 
 Here the usage of the add-on in a short explanatory video/gif.
 ![](https://github.com/Xylvier/Bisectplus/blob/master/wiki-images/Bisectplus.gif)
 
+![Bisectplus featuring Suzanne](https://github.com/Xylvier/Bisectplus/blob/master/wiki-images/Bisectplus_featuring_Suzanne.gif?raw=true)
+
 I hope the add-on will be of help for some, i learned a lot writing it.
 
 While the add-on is free, i'd appreciate every so little donation/motivation to [paypal.me/PatrickBuschIT](https://paypal.me/PatrickBuschIT)
