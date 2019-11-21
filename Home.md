@@ -1,0 +1,9 @@
+Welcome to the Bisectplus wiki!
+
+I found that the bisect tool had a lot of potential and after reading a good few questions in [blender.stackexchange.com](blender.stackexchange.com), i decided to try and get some features asked or mentioned included.
+
+One topic was to separate an object while being able to get both sides of the cut easy for further work.
+So to make it easy i ended up using a simple plane object, calculate all needed info for bisect from it to be used on the active object. With the object to bisect active, the tool can be started, which will then ask for a plane object to be chosen in a pop-up box. After the plane is selected and the "Ok" given, there will be 3 vertex groups generated for the object. The "bisectionloop" represents the cutline around the object, thus loop. The "sideA" and "sideB" each hold the vertices for the 2 sides of the bisection and both include the center. That way it is easy to select either and generate a new object if needed.
+
+Here the usage of the add-on in a short explanatory video/gif.
+ 
