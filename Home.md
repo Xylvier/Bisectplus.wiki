@@ -18,7 +18,7 @@ that all vertices will be considered for the bisection
 were taken over and allow now destructive bisections as well
 * the entire User Interface will only allow interaction if the selected object is a mesh, preventing attempts to bisect lights and cameras
 
-Here the usage of the add-on in a short explanatory video/gif.
+Here the usage of the add-on in a short explanatory videos.
 ![A](https://github.com/Xylvier/Bisectplus/blob/master/wiki-images/Bisectplus%201.1%20partA.gif)
 
 ![B](https://github.com/Xylvier/Bisectplus/blob/master/wiki-images/Bisectplus%201.1%20partB.gif)
